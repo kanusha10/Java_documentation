@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-right: 2px solid #C9CDCF;
+    height: 100vh;
+    width: 300px;
+    overflow-y: auto;
+    cursor: pointer;
+    background-color: #fff;
+    z-index: 1000;
+}
+
+#navbar header {
+    display: block;
+    font-size: 30px; 
+    padding: 30px 20px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.nav-link {
+    display: block;
+    padding: 20px 20px;
+    font-size: 19px;
+    text-decoration: none;
+    color: #57564F;
+    border-top: 2px solid #C9CDCF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #E6E6E6;
+}
+
+#main-doc {
+    position: absolute;
+    margin-left: 310px;
+    padding: 20px;
+    display: block;
+}
+
+.main-section header {
+    font-size: 25px; /* Keep original */
+    display: block;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.main-section p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+    font-size: 18px; /* Keep original */
+    color: #57564F;
+}
+
+.main-section li {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+    list-style-position: inside;
+    padding-left: 15px;
+    margin-top: 10px;
+    font-size: 18px; /* Keep original */
+    color: #57564F;
+}
+
+.main-section pre {
+    display: block;
+    margin-top: 10px;
+    background-color: #EEEEEE;
+    padding: 10px;
+    border-radius: 3px;
+    font-size: 15px; /* Keep original */
+    line-height: 1.5;
+    color: #334443;
+    overflow-x: auto;
+}
+
+/* --- Responsive Layout --- */
+
+/* Medium screens (Tablets) */
+@media (max-width: 992px) {
+    #navbar {
+        width: 250px;
+    }
+
+    #main-doc {
+        margin-left: 260px;
+    }
+}
+
+/* Small screens (Phones) */
+@media (max-width: 768px) {
+    #navbar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 2px solid #C9CDCF;
+    }
+
+    #navbar ul {
+        display: none;
+        flex-direction: column;
+    }
+
+    #navbar.active ul {
+        display: flex;
+    }
+
+    #navbar header {
+        cursor: pointer;
+        background-color: #f4f4f4;
+        border-bottom: 1px solid #ccc;
+    }
+
+    #main-doc {
+        margin-left: 0;
+        margin-top: 10px;
+        padding: 15px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+    .main-section pre {
+        overflow-x: auto; /* ensure code doesn't overflow */
+    }
+}

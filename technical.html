@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Java Documentation</title>
+  <link rel="stylesheet" href="technicalstyle.css">
+</head>
+
+<body>
+  <nav id="navbar">
+    <header>Java Documentation</header>
+    <ul>
+      <li><a href="#Introduction" class="nav-link">Introduction to Java</a></li>
+      <li><a href="#hello_world" class="nav-link">Understanding Hello World Program in Java</a></li>
+      <li><a href="#comments" class="nav-link">Comments in Java</a></li>
+      <li><a href="#Development" class="nav-link">Java Development Environment</a></li>
+      <li><a href="#modifier" class="nav-link">Access Modifiers in Java</a></li>
+      <li><a href="#arrays" class="nav-link">Arrays in Java</a></li>
+      <li><a href="#strings" class="nav-link">Java Strings</a></li>
+      <li><a href="#class" class="nav-link">Java classes</a></li>
+      <li><a href="#objects" class="nav-link">Java Objects</a></li>
+      <li><a href="#constructor" class="nav-link">Java Constructors</a></li>
+      <li><a href="#links" class="nav-link">References</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction to Java</header>
+      <article>
+        <p>Java is a high-level, object-oriented programming language developed by Sun Microsystems in 1995. It is
+          mostly used for building desktop applications, web applications, Android apps and enterprise systems.</p>
+        <ul>
+          <li>Platform Independent: Java is famous for its Write Once, Run Anywhere (WORA) feature. This means we can
+            write our Java code once and it will run on any device or operating system if Java Virtual Machine is
+            installed.</li>
+          <li>Simple: No complex features like pointers and multiple inheritance, which makes it a good choice for
+            beginners.</li>
+          <li>Secured: Since there are no pointers, it has built-in protections to keep our programs secure from common
+            problems like memory leakage and segment fault.</li>
+        </ul>
+      </article>
+    </section>
+    <section class="main-section" id="hello_world">
+      <header>Understanding Hello World Program in Java</header>
+      <article>
+        <p>When we learn any programming language, the first step is writing a simple program to display "Hello World".
+          So, here is a simple Java program that displays "Hello World" on the screen.</p>
+        <code><pre>// This is a simple Java program to print Hello World!
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+    }
+}</pre></code>
+      </article>
+    </section>
+    
+    <section class="main-section" id="comments">
+        <header>Comments in Java</header>
+        <article>
+          <p>The comments are the notes written inside the code to explain what we are doing. The comment lines are not executed while we run the program.</p>
+          <code><pre>// This is a single line comment</pre></code>
+          <code><pre>/*
+This is a multi-line comment.
+This is useful for explaining larger sections of code.
+*/</pre></code>
+        </article>
+    </section>
+
+    <section class="main-section" id="Development">
+      <header>Java Development Environment</header>
+      <article>
+        <p>To run Java on your machine, you first need to set up the Java environment properly. This includes configuring the required environment variables (such as PATH and JAVA_HOME).</p>
+        <ol>
+          <li>JVM (Java Virtual Machine): JVM is the engine that runs Java programs. It converts Java bytecode (compiled code) into machine code (understandable by the OS).</li>
+          <li>JRE (Java Runtime Environment): JRE = JVM + Libraries + Other components needed to run Java applications.</li>
+          <li>JDK (Java Development Kit): JDK = JRE + Development Tools. It is required for developing Java applications.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="main-section" id="modifier">
+      <header>Access Modifiers in Java</header>
+      <article>
+        <p>There are 4 types of access modifiers available in Java: </p>
+        <ol>
+          <li>Default : No keyword required and accessible within the same package</li>
+          <li>Private : Only accessible within the class.</li>
+          <li>Protected : Accessible within the class and its subclasses.</li>
+          <li>Public : Accessible from anywhere.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="main-section" id="arrays">
+      <header>Arrays in Java</header>
+      <article>
+        <p>In Java, an array is an important linear data structure that allows us to store multiple values of the same type.</p>
+        <ul>
+          <li>Arrays in Java are objects, like all other objects in Java, arrays implicitly inherit from the java.lang.Object class. This allows you to invoke methods defined in Object (such as toString(), equals() and hashCode()).</li>
+          <li>Arrays have a built-in length property, which provides the number of elements in the array</li>
+        </ul>
+        <code><pre>public class Geeks {
+    public static void main(String[] args)
+    {
+
+        // initializing array
+        int[] arr = {40, 55, 63, 17, 22};
+
+        // size of array
+        int n = arr.length;
+
+        // traversing array
+        for (int i = 0; i < n; i++)
+            System.out.print(arr[i] + " ");
+    }
+}</pre></code>
+      </article>
+    </section>
+
+    <section class="main-section" id="strings">
+      <header>Java Strings</header>
+      <article>
+        <p>In Java, a String is the type of object that can store a sequence of characters enclosed by double quotes and every character is stored in 16 bits, i.e., using UTF 16-bit encoding. A string acts the same as an array of characters. Java provides a robust and flexible API for handling strings, allowing for various operations such as concatenation, comparison and manipulation.</p>
+        <code><pre>public class Geeks {
+
+    // Main Function
+    public static void main(String args[])
+    {
+
+        // creating Java string using a new keyword
+        String str = new String("Geeks");
+
+        System.out.println(str);
+    }
+}</pre></code>
+      </article>
+    </section>
+
+    <section class="main-section" id="class">
+      <header>Java classes</header>
+      <article>
+        <p>A class in Java is a template with the help of which we create real-world entities known as objects that share common characteristics and properties.
+
+Here, the below Java code demonstrates the basic use of class in Java. It defines a Student class with two instance variables (id and n), creates an object s1 and prints values of s1.</p>
+<code><pre>// File: Student.java
+class Student {
+    int id;
+    String n;
+
+    // Added constructor to initialize both fields
+    public Student(int id, String n) {
+        this.id = id;
+        this.n = n;
+    }
+}
+
+// File: Main.java
+public class Main {
+    public static void main(String[] args) {
+        
+        // Creating Student object using the new constructor
+        Student s1 = new Student(10, "Alice");
+        
+        System.out.println(s1.id);  
+        System.out.println(s1.n);  
+    }
+}</pre></code>
+      </article>
+    </section>
+
+    <section class="main-section" id="objects">
+      <header>Java Objects</header>
+      <article>
+         <p>Objects are the instances of a class that are created to use the attributes and methods of a class. A typical Java program creates many objects, which as you know, interact by invoking methods. An object consists of:</p>
+         <ul>
+          <li>State: It is represented by attributes of an object. It also reflects the properties of an object.</li>
+          <li>Behavior: It is represented by the methods of an object. It also reflects the response of an object with other objects.</li>
+          <li>Identity: It gives a unique name to an object and enables one object to interact with other objects.
+</li>
+         </ul>
+         <code><pre>// Creating an object
+const person = {
+    name: "Alice",
+    age: 25,
+    city: "New York",
+    greet: function() {
+        console.log("Hello! My name is " + this.name);
+    }
+};
+
+// Accessing properties
+console.log(person.name); // Alice
+console.log(person.age);  // 25
+
+// Calling a method
+person.greet(); // Hello! My name is Alice
+</pre></code>
+      </article>
+    </section>
+
+    <section class="main-section" id="constructor">
+      <header>Java Constructors</header>
+      <article>
+        <p>In Java, constructors play an important role in object creation. A constructor is a special block of code that is called when an object is created. Its main job is to initialize the object, to set up its internal state, or to assign default values to its attributes. This process happens automatically when we use the "new" keyword to create an object.</p>
+        <ul>
+          <li>Same Name as the Class: A constructor has the same name as the class in which it is defined.</li>
+          <li>No Return Type: Constructors do not have any return type, not even void. The main purpose of a constructor is to initialize the object, not to return a value.
+</li>
+          <li>Automatically Called on Object Creation: When an object of a class is created, the constructor is called automatically to initialize the object’s attributes.</li>
+          <li>Used to Set Initial Values for Object Attributes: Constructors are primarily used to set the initial state or values of an object’s attributes when it is created.</li>
+        </ul>
+        <code><pre>// Constructor function
+function Person(name, age) {
+    this.name = name;
+    this.age = age;
+    this.greet = function() {
+        console.log("Hello! My name is " + this.name);
+    };
+}
+
+// Creating objects using the constructor
+const person1 = new Person("Alice", 25);
+const person2 = new Person("Bob", 30);
+
+// Accessing properties
+console.log(person1.name); // Alice
+console.log(person2.age);  // 30
+
+// Calling methods
+person1.greet(); // Hello! My name is Alice
+person2.greet(); // Hello! My name is Bob
+</pre></code>
+      </article>
+    </section>
+
+    <section class="main-section" id="links">
+      <header>References</header>
+      <article>
+        <p>These websites provide excellent resources for learning Java at all levels. W3Schools and Codecademy are beginner-friendly with interactive lessons, GeeksforGeeks offers detailed explanations and examples, Udemy provides structured video courses with projects, and CodeGym focuses on hands-on practice through exercises and challenges. Together, they help build a strong foundation and advance Java programming skills efficiently.</p>
+        <ol>
+          <li>W3Schools – Java Tutorial:<a href="https://www.w3schools.com/java/?utm_source=chatgpt.com">click here</a></li>
+          <li>Codecademy – Learn Java:<a href="https://www.codecademy.com/learn/learn-java?utm_source=chatgpt.com">click here</a></li>
+          <li>GeeksforGeeks – Java Tutorial:<a href="https://www.geeksforgeeks.org/java-tutorial/?utm_source=chatgpt.com">click here</a></li>
+          <li>Udemy – Java Programming Masterclass:<a href="https://www.udemy.com/course/java-the-complete-java-developer-course/">click here</a></li>
+          <li>CodeGym:<a href="https://codegym.cc/?utm_source=chatgpt.com">click here</a></li>
+        </ol>
+      </article>
+    </section>
+  </main>
+</body>
+
+</html>
